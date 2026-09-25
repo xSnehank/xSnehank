@@ -6,7 +6,7 @@ I spend most of my time on network security and offensive/defensive tooling, wit
 
 ## Skills & Tools
 
-**Languages:** Python, C#, PostgreSQL
+**Languages:** Python, C#, HTML, CSS, JavaScript, PostgreSQL
 
 **Security:** Network scanning & recon, basic exploit dev, application access control, working knowledge of common attack surfaces (ports, services, protocols)
 
